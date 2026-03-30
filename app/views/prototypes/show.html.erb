@@ -11,6 +11,7 @@
           <%= link_to "削除する", prototype_path(@prototype.id), data: { turbo_method: :delete }, class: :prototype__btn %>
         </div>
       <% end %>
+      <div class="prototype__image">
         <%= image_tag @prototype.image %>
       </div>
       <div class="prototype__body">
